@@ -1,4 +1,4 @@
-"""Command-line checker for a local Apex account CSV."""
+"""Command-line checker for a local Apex account CSV."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import csv
