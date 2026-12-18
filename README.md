@@ -32,3 +32,5 @@ The input is read as UTF-8, with an optional UTF-8 BOM. CSV parsing is strict. A
 ## CLI
 
 `--input` is required and takes the path to the CSV file. The JSON report contains `valid` (a boolean), `rows` (the number of data rows), and `errors` (a list of validation messages).
+
+<!-- refreshed: 2026-12-18 -->
